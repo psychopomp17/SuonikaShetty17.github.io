@@ -3,7 +3,7 @@
 A personal portfolio website built with HTML & CSS, showcasing my experience, activities, skills, and education.
 
 ## 🔗 Live Site
-[View Portfolio](https://your-live-link-here)
+[View Portfolio](file:///C:/Users/suoni/Downloads/suonika_portfolio%20(1).html)
 
 ## 👩‍💼 About
 I'm Suonika Shetty, a BBA Marketing student at PES University, Bengaluru (CGPA 8.41). I blend strategic thinking with creative execution across events, marketing, and community engagement.
